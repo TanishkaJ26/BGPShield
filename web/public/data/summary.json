@@ -5,26 +5,26 @@
   "path_coverage.json",
   "regional.json"
  ],
- "snapshot_date": "2026-11-27",
- "aspa_snapshot_date": "2026-11-27",
+ "snapshot_date": "2026-11-28",
+ "aspa_snapshot_date": "2026-11-28",
  "collectors": [
   "rrc06"
  ],
  "adoption": {
   "global": {
    "routed_networks": 86787,
-   "publishers": 3831,
-   "share_of_routed": 0.04414255591275191
+   "publishers": 3832,
+   "share_of_routed": 0.04415407837579361
   },
   "apnic region": {
-   "routed_networks": 20089,
+   "routed_networks": 20081,
    "publishers": 672,
-   "share_of_routed": 0.0334511424162477
+   "share_of_routed": 0.03346446890095115
   },
   "registered IN": {
-   "routed_networks": 2923,
+   "routed_networks": 2918,
    "publishers": 87,
-   "share_of_routed": 0.02976394115634622
+   "share_of_routed": 0.02981494174091844
   }
  },
  "largest_transit_publishing": {
@@ -33,12 +33,12 @@
   "publishing": 3
  },
  "path_coverage": {
-  "any": 0.43862233204365214,
-  "origin": 0.0827253086406319,
-  "neighbour": 0.19490856669540846,
-  "transit": 0.2722427206426324,
-  "adjacent_pair": 0.042619545786729475,
-  "all_hops": 9.865937864033157e-06
+  "any": 0.43857968388580665,
+  "origin": 0.08271570104426049,
+  "neighbour": 0.19490599334580422,
+  "transit": 0.27204911368055945,
+  "adjacent_pair": 0.04240581019947355,
+  "all_hops": 9.864515235236048e-06
  },
  "caveats": [
   "Country means country of registration, not where a network operates.",
