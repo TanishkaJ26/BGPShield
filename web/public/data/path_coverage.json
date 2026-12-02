@@ -1,13 +1,13 @@
 {
- "snapshot_date": "2026-11-29",
- "aspa_snapshot_date": "2026-11-29",
+ "snapshot_date": "2026-12-01",
+ "aspa_snapshot_date": "2026-12-01",
  "shares": {
-  "any": 0.43816860525009194,
-  "origin": 0.08265147023873261,
-  "neighbour": 0.19489111228926376,
-  "transit": 0.27143069807284986,
-  "adjacent_pair": 0.042437580399486606,
-  "all_hops": 9.866302890275395e-06
+  "any": 0.4387843960850975,
+  "origin": 0.08305635649515278,
+  "neighbour": 0.1948270260548713,
+  "transit": 0.2722690538212071,
+  "adjacent_pair": 0.04281736063167544,
+  "all_hops": 3.4809447283992876e-06
  },
  "notes": [
   "An ASPA record can only judge a hop when BOTH networks either side of it publish, so 'two publishers adjacent' is the first useful number here.",
