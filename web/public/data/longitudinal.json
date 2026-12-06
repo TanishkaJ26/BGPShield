@@ -2,18 +2,18 @@
  "dates": 1,
  "series": [
   {
-   "snapshot_date": "2026-12-04",
-   "routes": 6892008,
-   "rov_valid": 0.7350233778022313,
-   "rov_not_found": 0.26414029118944726,
-   "rov_invalid": 0.0008363310083215226,
-   "aspa_rows": 6892008,
-   "aspa_valid": 0.19820798234708956,
-   "aspa_invalid": 0.003760732721146,
-   "aspa_unknown": 0.7980312849317645,
-   "leak_findings": 353536,
-   "leak_leakers": 1158,
-   "leak_corroborated": 66561
+   "snapshot_date": "2026-12-05",
+   "routes": 6897583,
+   "rov_not_found": 0.26406061369613093,
+   "rov_invalid": 0.0008456585444495558,
+   "rov_valid": 0.7350937277594195,
+   "aspa_rows": 6897583,
+   "aspa_unknown": 0.7978142488462988,
+   "aspa_valid": 0.19838485452077922,
+   "aspa_invalid": 0.003800896632921996,
+   "leak_findings": 352515,
+   "leak_leakers": 1148,
+   "leak_corroborated": 66971
   }
  ],
  "notes": [
