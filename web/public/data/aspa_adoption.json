@@ -5770,12 +5770,12 @@
   },
   {
    "snapshot_date": "2026-12-07",
-   "country": "NL",
+   "country": "AU",
    "aspas": 132
   },
   {
    "snapshot_date": "2026-12-07",
-   "country": "AU",
+   "country": "NL",
    "aspas": 132
   },
   {
@@ -5815,22 +5815,22 @@
   },
   {
    "snapshot_date": "2026-12-07",
-   "country": "TR",
-   "aspas": 63
-  },
-  {
-   "snapshot_date": "2026-12-07",
    "country": "CN",
    "aspas": 63
   },
   {
    "snapshot_date": "2026-12-07",
-   "country": "PH",
-   "aspas": 62
+   "country": "TR",
+   "aspas": 63
   },
   {
    "snapshot_date": "2026-12-07",
    "country": "AR",
+   "aspas": 62
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "country": "PH",
    "aspas": 62
   },
   {
