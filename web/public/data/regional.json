@@ -1,67 +1,60 @@
 {
- "snapshot_date": "2026-12-07",
- "aspa_snapshot_date": "2026-12-07",
+ "snapshot_date": "2026-12-08",
+ "aspa_snapshot_date": "2026-12-08",
  "metadata_month": "2026-11",
  "country": "IN",
  "regions": [
   {
    "region": "global",
-   "networks": 123937,
-   "routed_networks": 86815,
-   "aspa_publishers": 4421,
-   "publishers_that_route": 3967,
-   "share_of_routed": 0.04569486839831826
+   "networks": 124090,
+   "routed_networks": 87047,
+   "aspa_publishers": 4463,
+   "publishers_that_route": 4007,
+   "share_of_routed": 0.0460326030764989
   },
   {
    "region": "apnic region",
    "networks": 31319,
-   "routed_networks": 19968,
-   "aspa_publishers": 796,
-   "publishers_that_route": 731,
-   "share_of_routed": 0.03660857371794872
+   "routed_networks": 20048,
+   "aspa_publishers": 805,
+   "publishers_that_route": 741,
+   "share_of_routed": 0.03696129289704709
   },
   {
    "region": "registered IN",
    "networks": 6271,
-   "routed_networks": 2922,
-   "aspa_publishers": 136,
-   "publishers_that_route": 119,
-   "share_of_routed": 0.04072553045859001
+   "routed_networks": 2925,
+   "aspa_publishers": 141,
+   "publishers_that_route": 124,
+   "share_of_routed": 0.0423931623931624
   }
  ],
  "largest_transit": [
   {
    "asn": 9498,
-   "cone_size": 3950,
-   "rank": 24,
+   "cone_size": 3945,
+   "rank": 21,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 4755,
-   "cone_size": 2654,
+   "cone_size": 2484,
    "rank": 36,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 9583,
-   "cone_size": 613,
-   "rank": 94,
+   "cone_size": 560,
+   "rank": 99,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 55836,
-   "cone_size": 432,
-   "rank": 135,
-   "publishes_aspa": false,
-   "rov_state_of_its_routes": "not seen"
-  },
-  {
-   "asn": 18229,
-   "cone_size": 396,
-   "rank": 143,
+   "cone_size": 415,
+   "rank": 141,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
@@ -73,100 +66,107 @@
    "rov_state_of_its_routes": "not seen"
   },
   {
+   "asn": 18229,
+   "cone_size": 385,
+   "rank": 147,
+   "publishes_aspa": false,
+   "rov_state_of_its_routes": "not seen"
+  },
+  {
    "asn": 45820,
-   "cone_size": 320,
-   "rank": 174,
+   "cone_size": 311,
+   "rank": 178,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 17762,
-   "cone_size": 238,
-   "rank": 232,
-   "publishes_aspa": false,
-   "rov_state_of_its_routes": "not seen"
-  },
-  {
-   "asn": 133296,
-   "cone_size": 204,
-   "rank": 264,
+   "cone_size": 213,
+   "rank": 259,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 9730,
    "cone_size": 194,
-   "rank": 276,
+   "rank": 280,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 45117,
-   "cone_size": 173,
-   "rank": 315,
+   "cone_size": 165,
+   "rank": 328,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 17439,
-   "cone_size": 118,
-   "rank": 431,
+   "cone_size": 107,
+   "rank": 463,
+   "publishes_aspa": false,
+   "rov_state_of_its_routes": "not seen"
+  },
+  {
+   "asn": 133296,
+   "cone_size": 107,
+   "rank": 462,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 17665,
-   "cone_size": 102,
-   "rank": 476,
+   "cone_size": 100,
+   "rank": 479,
    "publishes_aspa": false,
-   "rov_state_of_its_routes": "not seen"
-  },
-  {
-   "asn": 9829,
-   "cone_size": 82,
-   "rank": 578,
-   "publishes_aspa": true,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 9885,
    "cone_size": 82,
-   "rank": 581,
+   "rank": 574,
+   "publishes_aspa": true,
+   "rov_state_of_its_routes": "not seen"
+  },
+  {
+   "asn": 9829,
+   "cone_size": 80,
+   "rank": 586,
    "publishes_aspa": true,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 55824,
    "cone_size": 80,
-   "rank": 595,
+   "rank": 592,
    "publishes_aspa": true,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 132770,
-   "cone_size": 77,
-   "rank": 616,
+   "cone_size": 78,
+   "rank": 608,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 136334,
-   "cone_size": 63,
-   "rank": 726,
+   "cone_size": 61,
+   "rank": 731,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
-   "asn": 137085,
-   "cone_size": 59,
-   "rank": 756,
+   "asn": 135718,
+   "cone_size": 55,
+   "rank": 780,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   },
   {
    "asn": 140641,
-   "cone_size": 59,
-   "rank": 753,
+   "cone_size": 53,
+   "rank": 803,
    "publishes_aspa": false,
    "rov_state_of_its_routes": "not seen"
   }
