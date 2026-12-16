@@ -1,8 +1,8 @@
 {
  "generated_from": "bgpshield ingest-rpki (RIPE NCC RPKI archive, Routinator JSON)",
  "caveat_country": "Country is where the AS number is registered, not where the network operates.",
- "snapshots": 239,
- "latest_snapshot": "2026-12-14",
+ "snapshots": 240,
+ "latest_snapshot": "2026-12-15",
  "by_day": [
   {
    "snapshot_date": "2023-10-11",
@@ -1198,6 +1198,11 @@
    "snapshot_date": "2026-12-14",
    "aspas": 4632,
    "customer_asns": 4632
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "aspas": 4651,
+   "customer_asns": 4651
   }
  ],
  "by_trust_anchor": [
@@ -5875,131 +5880,151 @@
    "snapshot_date": "2026-12-14",
    "ta": "ripe",
    "aspas": 2513
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "ta": "apnic",
+   "aspas": 866
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "ta": "arin",
+   "aspas": 851
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "ta": "lacnic",
+   "aspas": 413
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "ta": "ripe",
+   "aspas": 2521
   }
  ],
  "latest_by_country": [
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "US",
-   "aspas": 755
+   "aspas": 757
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "DE",
-   "aspas": 352
+   "aspas": 354
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "GB",
    "aspas": 228
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "BR",
-   "aspas": 196
+   "aspas": 197
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "??",
-   "aspas": 178
+   "aspas": 183
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "FR",
    "aspas": 173
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "IN",
    "aspas": 149
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "BD",
    "aspas": 142
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "AU",
-   "aspas": 135
+   "aspas": 138
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "NL",
    "aspas": 131
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "RU",
+   "aspas": 100
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "country": "CH",
    "aspas": 99
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "IT",
    "aspas": 98
   },
   {
-   "snapshot_date": "2026-12-14",
-   "country": "CH",
-   "aspas": 98
-  },
-  {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "CA",
    "aspas": 97
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "CZ",
    "aspas": 88
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "PL",
    "aspas": 74
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "NO",
    "aspas": 70
   },
   {
-   "snapshot_date": "2026-12-14",
-   "country": "AR",
-   "aspas": 66
-  },
-  {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "TR",
    "aspas": 66
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
+   "country": "AR",
+   "aspas": 66
+  },
+  {
+   "snapshot_date": "2026-12-15",
    "country": "CN",
    "aspas": 64
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "PH",
    "aspas": 63
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "SE",
    "aspas": 53
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "ES",
    "aspas": 52
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "DK",
    "aspas": 51
   },
   {
-   "snapshot_date": "2026-12-14",
+   "snapshot_date": "2026-12-15",
    "country": "PK",
    "aspas": 49
   }
@@ -7438,6 +7463,12 @@
    "median_providers": 2.0,
    "max_providers": 251,
    "as0_records": 77
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "median_providers": 2.0,
+   "max_providers": 251,
+   "as0_records": 78
   }
  ]
 }
