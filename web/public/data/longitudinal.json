@@ -8,9 +8,9 @@
    "rov_valid": 0.7359791803154081,
    "rov_invalid": 0.0008452386554074352,
    "aspa_rows": 6906925,
-   "aspa_invalid": 0.0035072047256919686,
    "aspa_valid": 0.2030525885252844,
    "aspa_unknown": 0.7934402067490236,
+   "aspa_invalid": 0.0035072047256919686,
    "leak_findings": 363957,
    "leak_leakers": 1139,
    "leak_corroborated": 70615
