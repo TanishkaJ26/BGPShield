@@ -1,32 +1,32 @@
 {
- "snapshot_date": "2026-12-15",
- "aspa_snapshot_date": "2026-12-15",
+ "snapshot_date": "2026-12-16",
+ "aspa_snapshot_date": "2026-12-16",
  "metadata_month": "2026-11",
  "country": "IN",
  "regions": [
   {
    "region": "global",
    "networks": 124090,
-   "routed_networks": 87054,
-   "aspa_publishers": 4582,
-   "publishers_that_route": 4113,
-   "share_of_routed": 0.04724653663243504
+   "routed_networks": 86984,
+   "aspa_publishers": 4592,
+   "publishers_that_route": 4120,
+   "share_of_routed": 0.0473650326496827
   },
   {
    "region": "apnic region",
    "networks": 31319,
-   "routed_networks": 20032,
-   "aspa_publishers": 842,
-   "publishers_that_route": 771,
-   "share_of_routed": 0.03848841853035144
+   "routed_networks": 19977,
+   "aspa_publishers": 843,
+   "publishers_that_route": 772,
+   "share_of_routed": 0.038644441107273365
   },
   {
    "region": "registered IN",
    "networks": 6271,
    "routed_networks": 2923,
    "aspa_publishers": 149,
-   "publishers_that_route": 130,
-   "share_of_routed": 0.04447485460143688
+   "publishers_that_route": 131,
+   "share_of_routed": 0.04481696886760178
   }
  ],
  "largest_transit": [
